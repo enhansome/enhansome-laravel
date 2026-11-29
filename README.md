@@ -2,7 +2,7 @@
 
 > A curated list of awesome bookmarks, packages, tutorials, videos and other cool resources from the Laravel ecosystem.
 
-Inspired by [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,816 | 🐛 93 | 📅 2026-10-30
+Inspired by [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,818 | 🐛 93 | 📅 2026-10-30
 
 ## Table of Contents
 
@@ -47,11 +47,11 @@ Inspired by [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,8
 
 ##### Developer Tools
 
-* [IDE Helper](https://github.com/barryvdh/laravel-ide-helper) ⭐ 14,983 | 🐛 200 | 🌐 PHP | 📅 2026-11-03 - Generates a helper file for IDE auto-completion
+* [IDE Helper](https://github.com/barryvdh/laravel-ide-helper) ⭐ 14,985 | 🐛 200 | 🌐 PHP | 📅 2026-11-03 - Generates a helper file for IDE auto-completion
 * [Laravel API/Scaffold/CRUD Generator](https://github.com/InfyOmLabs/laravel-generator) ⭐ 3,807 | 🐛 84 | 🌐 PHP | 📅 2024-05-07 - Generator for APIs, CRUD scaffolds etc.
 * [Laravel API Documentation Generator](https://github.com/mpociot/laravel-apidoc-generator) ⭐ 3,440 | 🐛 54 | 🌐 PHP | 📅 2024-05-23 - Automatically generate your API documentation
 * [LaRecipe](https://github.com/saleem-hadad/larecipe) ⭐ 2,529 | 🐛 1 | 🌐 PHP | 📅 2026-10-30 - Write gorgeous documentations for your products using Markdown inside your Laravel app.
-* [Laravel 5 Extended Generators](https://github.com/laracasts/Laravel-5-Generators-Extended) ⭐ 2,413 | 🐛 30 | 🌐 PHP | 📅 2024-04-03 - Extends built-in file generators
+* [Laravel 5 Extended Generators](https://github.com/laracasts/Laravel-5-Generators-Extended) ⭐ 2,412 | 🐛 30 | 🌐 PHP | 📅 2024-04-03 - Extends built-in file generators
 * [Prequel](https://github.com/Protoqol/Prequel/) ⚠️ Archived - A clear and concise database management GUI tweaked for Laravel.
 * [Laravel Packager](https://github.com/Jeroen-G/Laravel-Packager) ⭐ 1,368 | 🐛 14 | 🌐 PHP | 📅 2026-11-09 - A CLI tool for creating Laravel packages
 * [Scaffold Interface](https://github.com/amranidev/scaffold-interface) ⭐ 910 | 🐛 14 | 🌐 PHP | 📅 2023-03-16 - A Smart CRUD Generator For Laravel
@@ -61,7 +61,7 @@ Inspired by [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,8
 
 ##### Testing & Debugging
 
-* [Debug Bar](https://github.com/barryvdh/laravel-debugbar) ⭐ 19,303 | 🐛 79 | 🌐 PHP | 📅 2026-10-28 - Integrates PHP Debug Bar with Laravel
+* [Debug Bar](https://github.com/barryvdh/laravel-debugbar) ⭐ 19,301 | 🐛 79 | 🌐 PHP | 📅 2026-10-28 - Integrates PHP Debug Bar with Laravel
 * [Clockwork](https://github.com/itsgoingd/clockwork) ⭐ 5,946 | 🐛 39 | 🌐 PHP | 📅 2026-08-29 - Integrates Clockwork Chrome extension for debugging and profiling apps
 * [Laravel Telescope](https://github.com/laravel/telescope) ⭐ 5,235 | 🐛 16 | 🌐 PHP | 📅 2026-11-17 - Laravel Telescope is an elegant debug assistant for the Laravel framework
 * [Laravel 5 Log Viewer](https://github.com/rap2hpoutre/laravel-log-viewer) ⭐ 3,192 | 🐛 43 | 🌐 PHP | 📅 2026-05-12 - Log viewer
@@ -78,7 +78,7 @@ Inspired by [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,8
 
 ##### Authentication & Authorization
 
-* [Laravel Permission](https://github.com/spatie/laravel-permission) ⭐ 12,993 | 🐛 5 | 🌐 PHP | 📅 2026-11-26 - Associate users with roles and permissions
+* [Laravel Permission](https://github.com/spatie/laravel-permission) ⭐ 12,994 | 🐛 5 | 🌐 PHP | 📅 2026-11-26 - Associate users with roles and permissions
 * [JWT Auth](https://github.com/tymondesigns/jwt-auth) ⭐ 11,472 | 🐛 612 | 🌐 PHP | 📅 2026-10-24 - JSON Web Token authentication for APIs
 * [Entrust](https://github.com/Zizaco/entrust) ⭐ 5,987 | 🐛 423 | 🌐 PHP | 📅 2025-01-08 - Role-based Permissions
 * [Socialite](https://github.com/laravel/socialite) ⭐ 5,750 | 🐛 4 | 🌐 PHP | 📅 2026-11-17 - OAuth authentication with Facebook, Google, Twitter etc.
@@ -86,7 +86,7 @@ Inspired by [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,8
 * [OAuth2 Server Laravel](https://github.com/lucadegasperi/oauth2-server-laravel) ⭐ 2,342 | 🐛 11 | 🌐 PHP | 📅 2023-08-18 - OAuth 2.0 authorization server and resource server
 * [Laratrust](https://github.com/santigarcor/laratrust) ⭐ 2,274 | 🐛 4 | 🌐 PHP | 📅 2026-11-10 - Roles, Permissions and teams
 * [Google2FA](https://github.com/antonioribeiro/google2fa) ⭐ 2,012 | 🐛 5 | 🌐 PHP | 📅 2026-11-26 - Google Two-Factor Authentication Module
-* [Doorman](https://github.com/clarkeash/doorman) ⭐ 1,048 | 🐛 2 | 🌐 PHP | 📅 2025-10-03 - Limit access to your Laravel applications by using invite codes
+* [Doorman](https://github.com/clarkeash/doorman) ⭐ 1,048 | 🐛 1 | 🌐 PHP | 📅 2026-11-28 - Limit access to your Laravel applications by using invite codes
 * [Laravel Heyman](https://github.com/imanghafoori1/laravel-heyman) ⭐ 925 | 🐛 4 | 🌐 PHP | 📅 2026-05-30 - Heyman continues where the above role-permission packages left off
 * [Adldap2 Laravel](https://github.com/Adldap2/Adldap2-Laravel) ⚠️ Archived - LDAP authentication and Active Directory management
 * [Laravel User Verification](https://github.com/jrean/laravel-user-verification) ⭐ 861 | 🐛 5 | 🌐 PHP | 📅 2026-04-28 - Handle the user verification flow and validate email
@@ -96,10 +96,10 @@ Inspired by [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,8
 ##### Utilities
 
 * [Laravel Proxy](https://github.com/fideloper/TrustedProxy) ⭐ 7,301 | 🐛 6 | 🌐 PHP | 📅 2024-01-09 - Handling sessions when behind load balancers or other intermediaries.
-* [Laravel Modules](https://github.com/nWidart/laravel-modules) ⭐ 6,239 | 🐛 5 | 🌐 PHP | 📅 2026-11-27 - Easy module management
+* [Laravel Modules](https://github.com/nWidart/laravel-modules) ⭐ 6,241 | 🐛 5 | 🌐 PHP | 📅 2026-11-27 - Easy module management
 * [Laravel Activitylog](https://github.com/spatie/laravel-activitylog) ⭐ 5,917 | 🐛 1 | 🌐 PHP | 📅 2026-11-26 - Log activity inside your Laravel app
 * [Laravel Datatables](https://github.com/yajra/laravel-datatables) ⭐ 4,861 | 🐛 37 | 🌐 PHP | 📅 2026-11-27 - jQuery DataTables API
-* [stancl/tenancy](https://github.com/stancl/tenancy) ⭐ 4,430 | 🐛 12 | 🌐 PHP | 📅 2026-11-27 - Automatic tenancy for your Laravel app. No code changes needed.
+* [stancl/tenancy](https://github.com/stancl/tenancy) ⭐ 4,430 | 🐛 12 | 🌐 PHP | 📅 2026-11-29 - Automatic tenancy for your Laravel app. No code changes needed.
 * [HTML](https://github.com/LaravelCollective/html) ⭐ 4,086 | 🐛 199 | 🌐 PHP | 📅 2024-07-16 - HTML and Form Builders for Laravel
 * [Eloquent Sluggable](https://github.com/cviebrock/eloquent-sluggable) ⭐ 3,994 | 🐛 0 | 🌐 PHP | 📅 2026-10-15 - Create slugs for Eloquent models
 * [Laravel Auditing](https://github.com/owen-it/laravel-auditing) ⭐ 3,474 | 🐛 14 | 🌐 PHP | 📅 2026-11-02 - Audit for Eloquent models
@@ -143,28 +143,28 @@ Inspired by [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,8
 * [Secure Headers](https://github.com/BePsvPT/secure-headers) ⭐ 550 | 🐛 2 | 🌐 PHP | 📅 2026-07-21 - Add security related headers to HTTP response
 * [Laravel Moderation](https://github.com/hootlex/laravel-moderation) ⭐ 527 | 🐛 16 | 🌐 PHP | 📅 2022-03-08 - Approve or reject resources like posts, comments, users, etc.
 * [noCAPTCHA](https://github.com/ARCANEDEV/noCAPTCHA) ⭐ 364 | 🐛 5 | 🌐 PHP | 📅 2024-04-13 - Helper for Google's new noCAPTCHA (reCAPTCHA)
-* [Charts](https://github.com/ConsoleTVs/Charts) ⭐ 86 | 🐛 6 | 🌐 PHP | 📅 2026-03-18 - Multi-library chart package to create interactive charts
+* [Charts](https://github.com/ConsoleTVs/Charts) ⭐ 86 | 🐛 5 | 🌐 PHP | 📅 2026-11-29 - Multi-library chart package to create interactive charts
 * [Laravel Breadcrumbs](https://github.com/davejamesmiller/laravel-breadcrumbs) - Create and manage breadcrumbs
 * [Listify](https://github.com/lookitsatravis/listify) - Add sorting/ordering capabilities to any Eloquent model
 * [Laravel Nova](https://nova.laravel.com/) - Nova is a beautifully designed administration panel for Laravel
 
 ##### Media & Document Management
 
-* [Intervention Image](https://github.com/Intervention/image) ⭐ 14,393 | 🐛 24 | 🌐 PHP | 📅 2026-11-25 - Image handling library for creating, editing and composing images
+* [Intervention Image](https://github.com/Intervention/image) ⭐ 14,394 | 🐛 24 | 🌐 PHP | 📅 2026-11-28 - Image handling library for creating, editing and composing images
 * [Laravel Excel](https://github.com/Maatwebsite/Laravel-Excel) ⭐ 12,713 | 🐛 0 | 🌐 PHP | 📅 2026-11-17 - Import and export Excel and CSV files
-* [Laravel DOMPDF](https://github.com/barryvdh/laravel-dompdf) ⭐ 7,298 | 🐛 99 | 🌐 PHP | 📅 2026-07-09 - HTML to PDF generator using [dompdf](https://github.com/dompdf/dompdf) ⭐ 11,220 | 🐛 560 | 🌐 PHP | 📅 2026-11-25
+* [Laravel DOMPDF](https://github.com/barryvdh/laravel-dompdf) ⭐ 7,298 | 🐛 99 | 🌐 PHP | 📅 2026-07-09 - HTML to PDF generator using [dompdf](https://github.com/dompdf/dompdf) ⭐ 11,221 | 🐛 556 | 🌐 PHP | 📅 2026-11-28
 * [Laravel MediaLibrary](https://github.com/spatie/laravel-medialibrary) ⭐ 6,171 | 🐛 4 | 🌐 PHP | 📅 2026-11-26 - Associate files with Eloquent models
 * [Laravel Snappy](https://github.com/barryvdh/laravel-snappy) ⭐ 2,755 | 🐛 51 | 🌐 PHP | 📅 2026-08-21 - HTML to PDF generator using wkhtmltopdf
 * [Fast Excel](https://github.com/rap2hpoutre/fast-excel) ⭐ 2,395 | 🐛 1 | 🌐 PHP | 📅 2026-10-29 - Fast XLSX, CSV and ODT import and export for Laravel
 * [Laravolt Avatar](https://github.com/laravolt/avatar) ⭐ 1,983 | 🐛 0 | 🌐 PHP | 📅 2026-11-07 - Plug n play avatar, turn name, email, and any other string into beautiful avatar (or gravatar), effortless.
-* [Laravel FFmpeg](https://github.com/pascalbaljetmedia/laravel-ffmpeg) ⭐ 1,818 | 🐛 0 | 🌐 PHP | 📅 2026-11-26 - This package provides an integration with FFmpeg for Laravel 5.8.
+* [Laravel FFmpeg](https://github.com/pascalbaljetmedia/laravel-ffmpeg) ⭐ 1,819 | 🐛 0 | 🌐 PHP | 📅 2026-11-26 - This package provides an integration with FFmpeg for Laravel 5.8.
 * [Laravel ImageUp](https://github.com/qcod/laravel-imageup) ⭐ 765 | 🐛 9 | 🌐 PHP | 📅 2026-11-23 - Yet another image manipulation package, adds tons of extra functionality
 * [Laravel Stapler](https://github.com/CodeSleeve/laravel-stapler) ⭐ 554 | 🐛 31 | 🌐 PHP | 📅 2018-05-12 - ORM-based file upload manager
 * [Laravel Glide](https://github.com/spatie/laravel-glide) ⭐ 444 | 🐛 0 | 🌐 PHP | 📅 2026-11-05 - Easily convert images with Glide
 
 ##### Integration with Javascript
 
-* [LiveWire](https://github.com/livewire/livewire) ⭐ 23,601 | 🐛 133 | 🌐 PHP | 📅 2026-11-24 - A magical front-end framework for Laravel
+* [LiveWire](https://github.com/livewire/livewire) ⭐ 23,601 | 🐛 134 | 🌐 PHP | 📅 2026-11-24 - A magical front-end framework for Laravel
 * [Ziggy](https://github.com/tightenco/ziggy) ⭐ 4,313 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-14 - Use your Laravel named routes in JavaScript
 * [PHP Vars to JavaScript Transformer](https://github.com/laracasts/PHP-Vars-To-Js-Transformer) ⭐ 2,194 | 🐛 24 | 🌐 PHP | 📅 2026-02-24 - Pass server-side string/array/collection/whatever to JavaScript
 * [Javascript Validation](https://github.com/proengsoft/laravel-jsvalidation) ⭐ 1,137 | 🐛 26 | 🌐 PHP | 📅 2026-05-22 - Use validation rules, messages, FormRequest and validators to validate forms in client-side
@@ -174,7 +174,7 @@ Inspired by [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,8
 
 ##### Databases, ORMs, Migrations & Seeding
 
-* [Laravel MongoDB](https://github.com/jenssegers/laravel-mongodb) ⭐ 7,055 | 🐛 44 | 🌐 PHP | 📅 2026-11-25 - Eloquent model and query builder with support for MongoDB
+* [Laravel MongoDB](https://github.com/jenssegers/laravel-mongodb) ⭐ 7,056 | 🐛 44 | 🌐 PHP | 📅 2026-11-25 - Eloquent model and query builder with support for MongoDB
 * [Laravel Backup](https://github.com/spatie/laravel-backup) ⭐ 6,032 | 🐛 2 | 🌐 PHP | 📅 2026-11-18 - Backup your app
 * [Laravel Repository](https://github.com/andersao/l5-repository) ⭐ 4,193 | 🐛 262 | 🌐 PHP | 📅 2026-05-27 - Repositories to abstract the database layer
 * [Laravel Nestedset](https://github.com/lazychaser/laravel-nestedset) ⭐ 3,800 | 🐛 219 | 🌐 PHP | 📅 2026-04-11 - Nested Sets pattern implementation
@@ -204,10 +204,10 @@ Inspired by [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,8
 
 ##### APIs
 
-* [Dingo API](https://github.com/dingo/api) ⭐ 9,392 | 🐛 196 | 🌐 PHP | 📅 2022-05-19 - Multi-purpose toolkit for developing RESTful APIs
+* [Dingo API](https://github.com/dingo/api) ⭐ 9,393 | 🐛 196 | 🌐 PHP | 📅 2022-05-19 - Multi-purpose toolkit for developing RESTful APIs
 * [Laravel CORS](https://github.com/barryvdh/laravel-cors) ⚠️ Archived - Add CORS (Cross-Origin Resource Sharing) headers support
 * [Lighthouse](https://github.com/nuwave/lighthouse) ⭐ 3,490 | 🐛 131 | 🌐 PHP | 📅 2026-11-18 - An up and coming GraphQL library for Laravel
-* [Laravel GraphQL](https://github.com/rebing/graphql-laravel) ⭐ 2,223 | 🐛 4 | 🌐 PHP | 📅 2026-11-27 - Supports Relay, eloquent models, validation and GraphiQL
+* [Laravel GraphQL](https://github.com/rebing/graphql-laravel) ⭐ 2,223 | 🐛 1 | 🌐 PHP | 📅 2026-11-28 - Supports Relay, eloquent models, validation and GraphiQL
 * [Laravel Fractal](https://github.com/spatie/laravel-fractal) ⭐ 1,900 | 🐛 0 | 🌐 PHP | 📅 2026-11-05 - Output complex, flexible, AJAX/RESTful data structures with Fractal
 * [Laravel Responder](https://github.com/flugger/laravel-responder) ⭐ 886 | 🐛 39 | 🌐 PHP | 📅 2026-09-22 - Build custom API responses with Fractal
 * [ApiGuard](https://github.com/chrisbjr/api-guard) ⭐ 690 | 🐛 25 | 🌐 PHP | 📅 2020-11-18 - Allow API authentication with API keys
@@ -241,7 +241,7 @@ Inspired by [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,8
 
 ##### Localization
 
-* [Language Files](https://github.com/caouecs/Laravel-lang) ⭐ 7,773 | 🐛 0 | 🌐 PHP | 📅 2026-11-25 - Validation, Pagination and Reminders language lines in 37 languages
+* [Language Files](https://github.com/caouecs/Laravel-lang) ⭐ 7,772 | 🐛 0 | 🌐 PHP | 📅 2026-11-28 - Validation, Pagination and Reminders language lines in 37 languages
 * [Laravel Localization](https://github.com/mcamara/laravel-localization) ⭐ 3,557 | 🐛 12 | 🌐 PHP | 📅 2026-11-22 - Add i18n support via routes
 * [Laravel Translatable](https://github.com/spatie/laravel-translatable) ⭐ 2,460 | 🐛 0 | 🌐 PHP | 📅 2026-11-05 - Making Eloquent models translatable by storing translations as JSON
 * [Laravel Translatable](https://github.com/dimsav/laravel-translatable) ⚠️ Archived - Retrieve and store translatable Eloquent model instances
@@ -264,7 +264,7 @@ Inspired by [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,8
 
 * [LaraDock](https://github.com/LaraDock/laradock) ⭐ 12,678 | 🐛 3 | 🌐 Dockerfile | 📅 2026-11-10 - Run Laravel on Docker (Like Homestead but for Docker instead of Vagrant)
 * [Devilbox](https://github.com/cytopia/devilbox) ⭐ 4,466 | 🐛 88 | 🌐 PHP | 📅 2024-04-19 - A dockerized and general-purpose LAMP/MEAN stack for every PHP version
-* [Valet Linux](https://github.com/cpriego/valet-linux) ⭐ 1,464 | 🐛 0 | 🌐 PHP | 📅 2026-11-27 - Development environment for Linux users
+* [Valet Linux](https://github.com/cpriego/valet-linux) ⭐ 1,465 | 🐛 0 | 🌐 PHP | 📅 2026-11-27 - Development environment for Linux users
 * [LaraEdit Docker](https://github.com/laraedit/laraedit-docker) ⭐ 444 | 🐛 18 | 🌐 Shell | 📅 2020-08-05 - Homestead environment in a single Docker container
 * [Stacker](https://github.com/Maxlab/stacker) ⭐ 358 | 🐛 3 | 🌐 Shell | 📅 2018-07-15 - The environment for local web development on Docker
 * [Homestead](https://laravel.com/docs/master/homestead) - Official Vagrant box for Laravel
@@ -415,7 +415,7 @@ Inspired by [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,8
 * [Laravel Zero - Console application](https://github.com/laravel-zero/laravel-zero) ⭐ 4,012 | 🐛 60 | 🌐 PHP | 📅 2026-10-14
 * [Hello API](https://github.com/Porto-SAP/Hello-API) ⭐ 3,094 | 🐛 12 | 🌐 PHP | 📅 2026-05-29
 * [Apiato](https://github.com/apiato/apiato) ⭐ 3,094 | 🐛 12 | 🌐 PHP | 📅 2026-05-29
-* [AdminLTE Laravel](https://github.com/acacha/adminlte-laravel) ⭐ 1,793 | 🐛 41 | 🌐 PHP | 📅 2025-10-23
+* [AdminLTE Laravel](https://github.com/acacha/adminlte-laravel) ⭐ 1,794 | 🐛 41 | 🌐 PHP | 📅 2025-10-23
 * [Laravel Hackathon Starter](https://github.com/unicodeveloper/laravel-hackathon-starter) ⭐ 1,677 | 🐛 9 | 🌐 PHP | 📅 2023-12-14
 * [Laravel Angular Material Starter](https://github.com/jadjoubran/laravel5-angular-material-starter) ⭐ 1,644 | 🐛 4 | 🌐 PHP | 📅 2026-11-12
 * [LaraAdmin](https://github.com/dwijitsolutions/laraadmin) ⭐ 1,583 | 🐛 163 | 🌐 JavaScript | 📅 2026-10-25
@@ -433,13 +433,13 @@ Inspired by [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,8
 
 ## Codebases for Reference
 
-* [Monica](https://github.com/monicahq/monica) ⭐ 25,853 | 🐛 350 | 🌐 PHP | 📅 2026-11-27 - Personal relationship management system
-* [Koel](https://github.com/phanan/koel) ⭐ 17,361 | 🐛 19 | 🌐 PHP | 📅 2026-11-27 - Personal music streaming server
-* [Snipe-IT](https://github.com/snipe/snipe-it) ⭐ 15,278 | 🐛 881 | 🌐 PHP | 📅 2026-11-26 - IT asset/license management system
-* [Cachet](https://github.com/cachethq/Cachet) ⭐ 15,275 | 🐛 10 | 🌐 PHP | 📅 2026-11-23 - Status page system for websites and APIs
-* [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) ⭐ 10,624 | 🐛 237 | 🌐 PHP | 📅 2026-11-27 - Invoicing, expenses, & time-tracking application
+* [Monica](https://github.com/monicahq/monica) ⭐ 25,857 | 🐛 356 | 🌐 PHP | 📅 2026-11-28 - Personal relationship management system
+* [Koel](https://github.com/phanan/koel) ⭐ 17,361 | 🐛 12 | 🌐 PHP | 📅 2026-11-28 - Personal music streaming server
+* [Snipe-IT](https://github.com/snipe/snipe-it) ⭐ 15,282 | 🐛 882 | 🌐 PHP | 📅 2026-11-26 - IT asset/license management system
+* [Cachet](https://github.com/cachethq/Cachet) ⭐ 15,276 | 🐛 10 | 🌐 PHP | 📅 2026-11-23 - Status page system for websites and APIs
+* [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) ⭐ 10,627 | 🐛 241 | 🌐 PHP | 📅 2026-11-29 - Invoicing, expenses, & time-tracking application
 * [Akaunting](https://github.com/akaunting/akaunting) ⭐ 10,353 | 🐛 3 | 🌐 PHP | 📅 2026-11-27 - Accounting software for small businesses and freelancers
-* [Pixelfed](https://github.com/pixelfed/pixelfed) ⭐ 7,155 | 🐛 114 | 🌐 PHP | 📅 2026-11-28 - A free and ethical photo sharing platform, powered by ActivityPub federation
+* [Pixelfed](https://github.com/pixelfed/pixelfed) ⭐ 7,156 | 🐛 116 | 🌐 PHP | 📅 2026-11-28 - A free and ethical photo sharing platform, powered by ActivityPub federation
 * [Attendize](https://github.com/Attendize/Attendize) ⭐ 4,278 | 🐛 295 | 🌐 PHP | 📅 2024-08-20 - Ticket selling and event management platform
 * [Canvas](https://github.com/cnvs/canvas) ⭐ 3,359 | 🐛 0 | 🌐 PHP | 📅 2026-11-24 - A Laravel Publishing Platform
 * [GitScrum](https://github.com/renatomarinho/laravel-gitscrum) ⭐ 2,904 | 🐛 61 | 🌐 PHP | 📅 2025-05-14 - Task management with Git and Scrum
@@ -454,15 +454,15 @@ Inspired by [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,8
 
 ## Content Management Systems
 
-* [OctoberCMS](https://github.com/octobercms/october) ⭐ 11,152 | 🐛 16 | 🌐 PHP | 📅 2026-11-27
-* [Twill](https://github.com/area17/twill) ⭐ 3,970 | 🐛 135 | 🌐 PHP | 📅 2026-09-09
-* [Microweber](https://github.com/microweber/microweber) ⭐ 3,443 | 🐛 388 | 🌐 HTML | 📅 2026-11-26
+* [OctoberCMS](https://github.com/octobercms/october) ⭐ 11,151 | 🐛 16 | 🌐 PHP | 📅 2026-11-27
+* [Twill](https://github.com/area17/twill) ⭐ 3,968 | 🐛 135 | 🌐 PHP | 📅 2026-09-09
+* [Microweber](https://github.com/microweber/microweber) ⭐ 3,442 | 🐛 388 | 🌐 HTML | 📅 2026-11-26
 * [PyroCMS](https://github.com/pyrocms/pyrocms) ⭐ 3,171 | 🐛 6 | 🌐 PHP | 📅 2026-10-13
 * [Lavalite](https://github.com/LavaLite/cms) ⭐ 2,889 | 🐛 213 | 🌐 PHP | 📅 2023-09-28
 * [PJ Blog](https://github.com/jcc/blog/) ⭐ 2,848 | 🐛 39 | 🌐 PHP | 📅 2023-06-08
-* [TypiCMS](https://github.com/typicms/base) ⭐ 1,619 | 🐛 4 | 🌐 PHP | 📅 2026-11-27
+* [TypiCMS](https://github.com/typicms/base) ⭐ 1,619 | 🐛 4 | 🌐 PHP | 📅 2026-11-28
 * [SleepingOwlAdmin](https://github.com/LaravelRUS/SleepingOwlAdmin) ⭐ 803 | 🐛 12 | 🌐 PHP | 📅 2026-09-10
-* [Asgard CMS](https://github.com/AsgardCms/Platform) ⭐ 787 | 🐛 83 | 🌐 PHP | 📅 2023-01-20
+* [Asgard CMS](https://github.com/AsgardCms/Platform) ⭐ 787 | 🐛 84 | 🌐 PHP | 📅 2023-01-20
 * [Coaster CMS](https://github.com/web-feet/coastercms) ⭐ 386 | 🐛 20 | 🌐 PHP | 📅 2021-04-17
 * [Borgert CMS](https://github.com/odirleiborgert/borgert-cms/) ⭐ 300 | 🐛 2 | 🌐 PHP | 📅 2019-12-08
 * [Laralum](https://github.com/Laralum/Laralum) ⭐ 293 | 🐛 3 | 🌐 PHP | 📅 2018-10-21
@@ -569,4 +569,4 @@ Awesome Laravel is licensed under a  [Creative Commons Attribution 4.0 Internati
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
