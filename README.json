@@ -695,7 +695,7 @@
                 "open_issues": 612,
                 "owner": "tymondesigns",
                 "repo": "jwt-auth",
-                "stars": 11472,
+                "stars": 11470,
                 "topics": [
                   "authentication",
                   "jwt",
@@ -721,7 +721,7 @@
                 "open_issues": 423,
                 "owner": "Zizaco",
                 "repo": "entrust",
-                "stars": 5987,
+                "stars": 5986,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:24:20.662Z"
@@ -1067,7 +1067,7 @@
                 "open_issues": 5,
                 "owner": "nWidart",
                 "repo": "laravel-modules",
-                "stars": 6241,
+                "stars": 6242,
                 "topics": [
                   "architecture",
                   "laravel",
@@ -1145,8 +1145,8 @@
                 "id": 166299071,
                 "language": "PHP",
                 "license": "MIT",
-                "last_commit": "2026-11-29T00:49:17Z",
-                "open_issues": 12,
+                "last_commit": "2026-11-30T08:28:20Z",
+                "open_issues": 13,
                 "owner": "archtechx",
                 "repo": "tenancy",
                 "stars": 4430,
@@ -1294,7 +1294,7 @@
                 "open_issues": 0,
                 "owner": "Propaganistas",
                 "repo": "Laravel-Phone",
-                "stars": 3039,
+                "stars": 3040,
                 "topics": [
                   "laravel",
                   "libphonenumber",
@@ -1350,7 +1350,7 @@
                 "open_issues": 123,
                 "owner": "VentureCraft",
                 "repo": "revisionable",
-                "stars": 2610,
+                "stars": 2609,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:24:20.662Z"
@@ -1427,7 +1427,7 @@
                 "open_issues": 3,
                 "owner": "cmgmyr",
                 "repo": "laravel-messenger",
-                "stars": 2572,
+                "stars": 2571,
                 "topics": [
                   "composer",
                   "composer-packages",
@@ -1780,7 +1780,7 @@
                 "open_issues": 0,
                 "owner": "spatie",
                 "repo": "laravel-cookie-consent",
-                "stars": 1494,
+                "stars": 1495,
                 "topics": [
                   "cookie",
                   "eu",
@@ -1827,10 +1827,10 @@
                 "language": "PHP",
                 "license": "MIT",
                 "last_commit": "2026-10-26T13:41:44Z",
-                "open_issues": 2,
+                "open_issues": 3,
                 "owner": "laravel",
                 "repo": "vat-calculator",
-                "stars": 1287,
+                "stars": 1286,
                 "topics": [
                   "cashier",
                   "eu-moss-tax",
@@ -2350,17 +2350,21 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "[Deprecated] Charts for Laravel",
-                "homepage": null,
+                "description": "Charts for Laravel",
+                "homepage": "https://charts.erik.cat",
                 "id": 522507763,
                 "language": "PHP",
                 "license": "MIT",
-                "last_commit": "2026-11-29T02:31:26Z",
+                "last_commit": "2026-11-29T10:57:26Z",
                 "open_issues": 5,
                 "owner": "ConsoleTVs",
                 "repo": "Charts",
                 "stars": 86,
-                "topics": []
+                "topics": [
+                  "charts",
+                  "laravel",
+                  "php"
+                ]
               },
               "first_seen": "2026-08-28T13:24:20.662Z"
             }
@@ -2387,7 +2391,7 @@
                 "open_issues": 24,
                 "owner": "Intervention",
                 "repo": "image",
-                "stars": 14394,
+                "stars": 14395,
                 "topics": [
                   "gd",
                   "image",
@@ -2414,7 +2418,7 @@
                 "open_issues": 0,
                 "owner": "SpartnerNL",
                 "repo": "Laravel-Excel",
-                "stars": 12713,
+                "stars": 12715,
                 "topics": [
                   "csv",
                   "laravel",
@@ -2443,7 +2447,7 @@
                 "open_issues": 99,
                 "owner": "barryvdh",
                 "repo": "laravel-dompdf",
-                "stars": 7298,
+                "stars": 7299,
                 "topics": [
                   "hacktoberfest",
                   "laravel",
@@ -2693,7 +2697,7 @@
                 "open_issues": 134,
                 "owner": "livewire",
                 "repo": "livewire",
-                "stars": 23601,
+                "stars": 23600,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:24:20.662Z"
@@ -2740,7 +2744,7 @@
                 "open_issues": 24,
                 "owner": "laracasts",
                 "repo": "PHP-Vars-To-Js-Transformer",
-                "stars": 2194,
+                "stars": 2193,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:24:20.662Z"
@@ -2761,7 +2765,7 @@
                 "open_issues": 26,
                 "owner": "proengsoft",
                 "repo": "laravel-jsvalidation",
-                "stars": 1137,
+                "stars": 1136,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:24:20.662Z"
@@ -2895,7 +2899,7 @@
                 "open_issues": 2,
                 "owner": "spatie",
                 "repo": "laravel-backup",
-                "stars": 6032,
+                "stars": 6031,
                 "topics": [
                   "backup",
                   "database",
@@ -2998,7 +3002,7 @@
                 "open_issues": 0,
                 "owner": "orangehill",
                 "repo": "iseed",
-                "stars": 2894,
+                "stars": 2893,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:24:20.662Z"
@@ -3254,8 +3258,8 @@
                 "id": 52596904,
                 "language": "PHP",
                 "license": "MIT",
-                "last_commit": "2026-11-03T12:14:15Z",
-                "open_issues": 59,
+                "last_commit": "2026-11-30T07:00:23Z",
+                "open_issues": 57,
                 "owner": "teamtnt",
                 "repo": "tntsearch",
                 "stars": 3198,
@@ -3342,7 +3346,7 @@
                 "language": "PHP",
                 "license": "MIT",
                 "last_commit": "2026-08-18T10:09:07Z",
-                "open_issues": 1,
+                "open_issues": 0,
                 "owner": "teamtnt",
                 "repo": "laravel-scout-tntsearch-driver",
                 "stars": 1133,
@@ -3538,8 +3542,8 @@
                 "id": 59965104,
                 "language": "PHP",
                 "license": "MIT",
-                "last_commit": "2026-11-18T12:15:41Z",
-                "open_issues": 131,
+                "last_commit": "2026-11-30T10:00:17Z",
+                "open_issues": 129,
                 "owner": "nuwave",
                 "repo": "lighthouse",
                 "stars": 3490,
@@ -4067,7 +4071,7 @@
                 "id": 10371103,
                 "language": "PHP",
                 "license": "MIT",
-                "last_commit": "2026-11-28T18:48:41Z",
+                "last_commit": "2026-11-30T00:56:25Z",
                 "open_issues": 0,
                 "owner": "Laravel-Lang",
                 "repo": "lang",
@@ -4645,7 +4649,7 @@
             "open_issues": 132,
             "owner": "rocketeers",
             "repo": "rocketeer",
-            "stars": 2622,
+            "stars": 2621,
             "topics": [
               "deployment",
               "php"
@@ -4675,7 +4679,7 @@
             "open_issues": 40,
             "owner": "alexeymezenin",
             "repo": "laravel-best-practices",
-            "stars": 12319,
+            "stars": 12318,
             "topics": [
               "best-practices",
               "laravel"
@@ -4705,7 +4709,7 @@
             "open_issues": 457,
             "owner": "thedevdojo",
             "repo": "voyager",
-            "stars": 11773,
+            "stars": 11774,
             "topics": [
               "laravel",
               "laravel-admin",
@@ -4785,7 +4789,7 @@
             "open_issues": 186,
             "owner": "orchidsoftware",
             "repo": "platform",
-            "stars": 4799,
+            "stars": 4798,
             "topics": [
               "admin",
               "dashboard",
@@ -5343,11 +5347,11 @@
             "id": 82238168,
             "language": "PHP",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-28T21:34:11Z",
+            "last_commit": "2026-11-30T02:02:36Z",
             "open_issues": 356,
             "owner": "monicahq",
             "repo": "monica",
-            "stars": 25857,
+            "stars": 25872,
             "topics": [
               "crm",
               "family",
@@ -5373,11 +5377,11 @@
             "id": 47495360,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-11-28T13:33:53Z",
-            "open_issues": 12,
+            "last_commit": "2026-11-30T09:57:15Z",
+            "open_issues": 11,
             "owner": "koel",
             "repo": "koel",
-            "stars": 17361,
+            "stars": 17362,
             "topics": [
               "audio",
               "hacktoberfest",
@@ -5402,11 +5406,11 @@
             "id": 14346979,
             "language": "PHP",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-26T16:26:00Z",
-            "open_issues": 882,
+            "last_commit": "2026-11-30T10:12:31Z",
+            "open_issues": 888,
             "owner": "grokability",
             "repo": "snipe-it",
-            "stars": 15282,
+            "stars": 15293,
             "topics": [
               "asset-management",
               "asset-manager",
@@ -5429,11 +5433,11 @@
             "id": 26730195,
             "language": "PHP",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-23T07:12:12Z",
-            "open_issues": 10,
+            "last_commit": "2026-11-30T10:37:52Z",
+            "open_issues": 9,
             "owner": "cachethq",
             "repo": "cachet",
-            "stars": 15276,
+            "stars": 15277,
             "topics": [
               "cachet",
               "laravel",
@@ -5458,11 +5462,11 @@
             "id": 14716368,
             "language": "PHP",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T07:33:23Z",
+            "last_commit": "2026-11-30T04:55:45Z",
             "open_issues": 241,
             "owner": "invoiceninja",
             "repo": "invoiceninja",
-            "stars": 10627,
+            "stars": 10630,
             "topics": [
               "einvoicing",
               "expenses",
@@ -5500,7 +5504,7 @@
             "open_issues": 3,
             "owner": "akaunting",
             "repo": "akaunting",
-            "stars": 10353,
+            "stars": 10354,
             "topics": [
               "accounting",
               "akaunting",
@@ -5537,11 +5541,11 @@
             "id": 129829848,
             "language": "PHP",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-28T06:28:26Z",
-            "open_issues": 116,
+            "last_commit": "2026-11-30T08:03:24Z",
+            "open_issues": 115,
             "owner": "pixelfed",
             "repo": "pixelfed",
-            "stars": 7156,
+            "stars": 7157,
             "topics": [
               "activitypub",
               "federation",
@@ -5653,7 +5657,7 @@
             "id": 12895187,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-11-27T02:04:53Z",
+            "last_commit": "2026-11-29T19:33:43Z",
             "open_issues": 2,
             "owner": "laravelio",
             "repo": "laravel.io",
@@ -5850,7 +5854,7 @@
             "id": 14732311,
             "language": "PHP",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T23:10:53Z",
+            "last_commit": "2026-11-30T10:14:29Z",
             "open_issues": 16,
             "owner": "octobercms",
             "repo": "october",
@@ -5909,11 +5913,11 @@
             "id": 968839,
             "language": "HTML",
             "license": "MIT",
-            "last_commit": "2026-11-26T13:27:05Z",
+            "last_commit": "2026-11-29T14:40:47Z",
             "open_issues": 388,
             "owner": "microweber",
             "repo": "microweber",
-            "stars": 3442,
+            "stars": 3441,
             "topics": [
               "cms",
               "content-management",
@@ -5974,7 +5978,7 @@
             "open_issues": 213,
             "owner": "LavaLite",
             "repo": "cms",
-            "stars": 2889,
+            "stars": 2888,
             "topics": [
               "admin-dashboard",
               "bootstrap",
@@ -6035,7 +6039,7 @@
             "id": 28512514,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-11-28T12:58:40Z",
+            "last_commit": "2026-11-29T12:56:17Z",
             "open_issues": 4,
             "owner": "typicms",
             "repo": "typicms",
@@ -6208,7 +6212,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T09:30:30.499Z",
+    "last_updated": "2026-11-30T10:40:34.148Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of bookmarks, packages, tutorials, videos and other cool resources from the Laravel ecosystem",
@@ -6217,10 +6221,10 @@
       "language": null,
       "license": null,
       "last_commit": "2024-07-03T15:59:36Z",
-      "open_issues": 103,
+      "open_issues": 104,
       "owner": "chiraggude",
       "repo": "awesome-laravel",
-      "stars": 13140,
+      "stars": 13141,
       "topics": [
         "awesome",
         "laravel",
